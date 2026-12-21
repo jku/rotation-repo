@@ -8,16 +8,8 @@
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-21T11:06:50Z",
+  "expires": "2027-12-21T11:07:10Z",
   "keys": {
-   "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6": {
-    "keytype": "ecdsa",
-    "keyval": {
-     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETtERWQNNQyqQZw8BolFoHqvvgcbw\n0pO7pQNzcHVzTcooYhOIZJcTfdY2rVWN4A7WXZYoNvPBY3XZqLxhAkyrWw==\n-----END PUBLIC KEY-----\n"
-    },
-    "scheme": "ecdsa-sha2-nistp256",
-    "x-tuf-on-ci-keyowner": "@jku"
-   },
    "fb1df64669c47e4d27c680d9b62e66d3b44904787c475b27d4783c31d7c8bee7": {
     "keytype": "sigstore-oidc",
     "keyval": {
@@ -42,9 +34,7 @@
     "x-tuf-on-ci-signing-period": 60
    },
    "targets": {
-    "keyids": [
-     "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6"
-    ],
+    "keyids": [],
     "threshold": 1
    },
    "timestamp": {
