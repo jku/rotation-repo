@@ -1,0 +1,78 @@
+{
+ "signatures": [
+  {
+   "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
+   "sig": "3046022100964d1d205d007249a5882bd142a3901718eb38c320f9b9fafb850e76ff32179f022100d6478d5bba23dce5043d13b6f28f438bc3986ae722b46e53c719823a68126879"
+  },
+  {
+   "keyid": "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6",
+   "sig": "3046022100c0b139fcaf4c26323e47620f41b376d420140746b55fdc24896142ba40434a0e022100acee73778a87fcdb0ac9e95f93aed3d8ecc04582694484207be79a15d62a01f7"
+  }
+ ],
+ "signed": {
+  "_type": "root",
+  "consistent_snapshot": true,
+  "expires": "2027-12-21T11:59:28Z",
+  "keys": {
+   "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETtERWQNNQyqQZw8BolFoHqvvgcbw\n0pO7pQNzcHVzTcooYhOIZJcTfdY2rVWN4A7WXZYoNvPBY3XZqLxhAkyrWw==\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp256",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
+   "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEohqIdE+yTl4OxpX8ZxNUPrg3SL9H\nBDnhZuceKkxy2oMhUOxhWweZeG3bfM1T4ZLnJimC6CAYVU5+F5jZCoftRw==\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp256",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
+   "fb1df64669c47e4d27c680d9b62e66d3b44904787c475b27d4783c31d7c8bee7": {
+    "keytype": "sigstore-oidc",
+    "keyval": {
+     "identity": "https://github.com/jku/rotation-repo/.github/workflows/online-sign.yml@refs/heads/main",
+     "issuer": "https://token.actions.githubusercontent.com"
+    },
+    "scheme": "Fulcio",
+    "x-tuf-on-ci-online-uri": "sigstore:"
+   }
+  },
+  "roles": {
+   "root": {
+    "keyids": [
+     "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6"
+    ],
+    "threshold": 1
+   },
+   "snapshot": {
+    "keyids": [
+     "fb1df64669c47e4d27c680d9b62e66d3b44904787c475b27d4783c31d7c8bee7"
+    ],
+    "threshold": 1,
+    "x-tuf-on-ci-expiry-period": 365,
+    "x-tuf-on-ci-signing-period": 60
+   },
+   "targets": {
+    "keyids": [
+     "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81"
+    ],
+    "threshold": 1
+   },
+   "timestamp": {
+    "keyids": [
+     "fb1df64669c47e4d27c680d9b62e66d3b44904787c475b27d4783c31d7c8bee7"
+    ],
+    "threshold": 1,
+    "x-tuf-on-ci-expiry-period": 2,
+    "x-tuf-on-ci-signing-period": 1
+   }
+  },
+  "spec_version": "1.0.31",
+  "version": 4,
+  "x-tuf-on-ci-expiry-period": 365,
+  "x-tuf-on-ci-signing-period": 60
+ }
+}

@@ -1,19 +1,27 @@
 {
  "signatures": [
   {
-   "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
-   "sig": "30650230590de2a420fb42b6bf5c713abb8fa7586816e9ad03080a4d283fe76c4669415657bbf72a91b40ad0da013f687fee2de5023100ef979d75a50a6541fd844cb7d6a1e6c13e682b8e57e2058357f57cabac2eb07d556f297794cb2e53adb6980cc27ae3a1"
+   "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
+   "sig": "3046022100964d1d205d007249a5882bd142a3901718eb38c320f9b9fafb850e76ff32179f022100d6478d5bba23dce5043d13b6f28f438bc3986ae722b46e53c719823a68126879"
   },
   {
-   "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
-   "sig": "3046022100ea792abcaad459cef2af389daa145441fec30eeef518ac25d082268f259db820022100d41913f15e41b472ac03d8abd95adf8bb166875d36667b8b47b7dc1949575704"
+   "keyid": "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6",
+   "sig": "3046022100c0b139fcaf4c26323e47620f41b376d420140746b55fdc24896142ba40434a0e022100acee73778a87fcdb0ac9e95f93aed3d8ecc04582694484207be79a15d62a01f7"
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-21T11:08:57Z",
+  "expires": "2027-12-21T11:59:28Z",
   "keys": {
+   "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETtERWQNNQyqQZw8BolFoHqvvgcbw\n0pO7pQNzcHVzTcooYhOIZJcTfdY2rVWN4A7WXZYoNvPBY3XZqLxhAkyrWw==\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp256",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
    "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81": {
     "keytype": "ecdsa",
     "keyval": {
@@ -35,7 +43,7 @@
   "roles": {
    "root": {
     "keyids": [
-     "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81"
+     "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6"
     ],
     "threshold": 1
    },
@@ -63,7 +71,7 @@
    }
   },
   "spec_version": "1.0.31",
-  "version": 3,
+  "version": 4,
   "x-tuf-on-ci-expiry-period": 365,
   "x-tuf-on-ci-signing-period": 60
  }
