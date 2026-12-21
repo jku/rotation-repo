@@ -1,27 +1,15 @@
 {
  "signatures": [
   {
-   "keyid": "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6",
-   "sig": "304502210096f062659804381da1a79b8bd5ae53c606dd3d91746368d94804aa3b60fa43740220303ce91caa5d97f06e6016f6f4bd35c735354274f042c605f40bb350167eda3b"
-  },
-  {
    "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
-   "sig": "3066023100c54c6bd284b166a783498f6e5cddae34b183460b19235df8c465c1e1919236c7be32dbf5732ee24e98ed65d048ef7832023100e90c0efca4fc2e1f45d3bf533d85f286ca056383a9d355104889bf94286a6876b0d0db57fdb47839cd82a1aeb258cf7f"
+   "sig": ""
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-21T09:48:06Z",
+  "expires": "2027-12-21T11:06:50Z",
   "keys": {
-   "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a": {
-    "keytype": "ecdsa",
-    "keyval": {
-     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEpCxiIpPpaLZmGkMp0p8pUb5wwCtHogzj\n6ZEstSZpyvr2sPoYJANM9Q+wN8yCySIR87c7Pzy80LcNhhO+lRy7dX5x2Qt8KFjl\nZ1DVrBDUoZXJ0Are0cMJSvmKr807NZtk\n-----END PUBLIC KEY-----\n"
-    },
-    "scheme": "ecdsa-sha2-nistp384",
-    "x-tuf-on-ci-keyowner": "@jku"
-   },
    "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6": {
     "keytype": "ecdsa",
     "keyval": {
@@ -42,9 +30,7 @@
   },
   "roles": {
    "root": {
-    "keyids": [
-     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
-    ],
+    "keyids": [],
     "threshold": 1
    },
    "snapshot": {
@@ -71,7 +57,7 @@
    }
   },
   "spec_version": "1.0.31",
-  "version": 2,
+  "version": 3,
   "x-tuf-on-ci-expiry-period": 365,
   "x-tuf-on-ci-signing-period": 60
  }
