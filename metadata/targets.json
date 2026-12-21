@@ -1,5 +1,10 @@
 {
- "signatures": [],
+ "signatures": [
+  {
+   "keyid": "aa61e09f6af7662ac686cf0c6364079f63d3e7a86836684eeced93eace3acd81",
+   "sig": "30460221008275f8d519f81bb5b5f0609f523db4db849101a0bf517d8d87809544d4185cee0221008e82f9aa274ed1ce8d9ad483b1cce6834bbd2ce3bd212078875ba8765bc67e3f"
+  }
+ ],
  "signed": {
   "_type": "targets",
   "expires": "2027-12-21T11:07:10Z",
