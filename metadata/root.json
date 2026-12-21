@@ -2,14 +2,26 @@
  "signatures": [
   {
    "keyid": "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6",
-   "sig": "304402205062c5e5a88f3b9776e27b91a3391768c06b7898dd4a7b846724e2298671e4b9022051b250e1782f36192a7d9917f34518c2bf54ca6e76c844d681fb4014badbddee"
+   "sig": ""
+  },
+  {
+   "keyid": "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a",
+   "sig": ""
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-21T09:41:25Z",
+  "expires": "2027-12-21T09:48:06Z",
   "keys": {
+   "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEpCxiIpPpaLZmGkMp0p8pUb5wwCtHogzj\n6ZEstSZpyvr2sPoYJANM9Q+wN8yCySIR87c7Pzy80LcNhhO+lRy7dX5x2Qt8KFjl\nZ1DVrBDUoZXJ0Are0cMJSvmKr807NZtk\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
    "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6": {
     "keytype": "ecdsa",
     "keyval": {
@@ -31,7 +43,7 @@
   "roles": {
    "root": {
     "keyids": [
-     "28d6a52f20fb00c5b8dd3f414a91eb0946d4ec354a400939342fcfd83d77b4a6"
+     "0734be68b14b89ebc8add5443eff62075c718350c90589b18d71dcc55ffb024a"
     ],
     "threshold": 1
    },
@@ -59,7 +71,7 @@
    }
   },
   "spec_version": "1.0.31",
-  "version": 1,
+  "version": 2,
   "x-tuf-on-ci-expiry-period": 365,
   "x-tuf-on-ci-signing-period": 60
  }
